@@ -1,0 +1,100 @@
+name,stargazers_count,description,language,forks_count,open_issues_count,size,created_at,pushed_at,archived
+getpython3.com,46,getpython3.com page and resources.,CSS,15,8,400,2011-09-28 12:30:52+00:00,2018-06-08 16:26:41+00:00,False
+community-starter-kit,52,Collection of resources for Python community organizers,Python,23,3,225,2012-03-12 19:23:37+00:00,2013-01-22 18:33:31+00:00,False
+psf-docs,23,PSF Docs,Python,9,3,182,2012-05-06 14:19:20+00:00,2015-08-13 09:51:44+00:00,False
+historic-python-materials,24,Contains some old pages from python.org,Python,14,0,20969,2012-05-11 16:15:38+00:00,2012-05-11 16:33:10+00:00,False
+psf-chef,47,Chef configuration and cookbooks for the Python Software Foundation,Ruby,34,1,8943,2012-05-21 02:31:56+00:00,2020-02-13 13:34:53+00:00,True
+psfoutreach,8,PSF Outreach website,Shell,7,9,572,2012-08-31 15:19:30+00:00,2012-10-05 17:31:05+00:00,False
+pythondotorg,1673,Source code for python.org,Python,712,27,28184,2012-10-08 16:00:15+00:00,2026-11-13 13:47:55+00:00,False
+mypy,20735,Optional static typing for Python,Python,3492,3252,89751,2012-12-07 13:30:23+00:00,2026-11-20 15:13:05+00:00,False
+raspberryio,229,Source code for raspberry.io,Python,38,19,4649,2013-01-11 21:29:18+00:00,2014-04-22 15:28:51+00:00,True
+pycon-code-of-conduct,118,pycon code of conduct,,91,7,39,2013-03-21 14:08:58+00:00,2019-05-07 13:22:10+00:00,False
+peps,5040,Python Enhancement Proposals,reStructuredText,1823,58,48921,2013-10-08 13:27:12+00:00,2026-11-19 21:40:36+00:00,False
+psf-salt,125,PSF infrastructure configuration,Hurl,71,41,5879,2014-08-22 22:49:43+00:00,2026-11-19 19:42:45+00:00,False
+docsbuild-scripts,83,Scripts for building the documentation on docs.python.org,Python,72,8,478,2014-09-01 19:29:17+00:00,2026-11-01 01:55:57+00:00,False
+planet,144,Configuration for Python planets,Python,203,38,1297,2014-09-19 04:26:25+00:00,2026-11-02 09:37:21+00:00,False
+typing,1784,Python static typing home. Hosts the documentation and a user help forum.,Python,311,233,4359,2014-09-29 16:54:42+00:00,2026-11-19 01:39:51+00:00,False
+speed.python.org,15,,HTML,2,0,26,2014-12-18 19:48:53+00:00,2016-09-07 20:52:25+00:00,True
+typeshed,5157,"Collection of library stubs for Python, with static types",Python,2154,441,34727,2015-03-05 04:51:28+00:00,2026-11-22 12:41:18+00:00,False
+asyncio,1081,asyncio historical repository,,180,86,2225,2015-04-10 16:41:54+00:00,2021-04-28 17:37:52+00:00,True
+buildbot,8,Fork of BuildBot formerly running on buildbot.python.org,Python,7,0,42115,2015-08-17 16:56:20+00:00,2017-02-08 05:41:03+00:00,True
+psf-packages,9,Packages for the PSF infrastructure,HTML,4,1,7455,2015-10-05 17:13:37+00:00,2024-07-09 16:23:07+00:00,False
+typed_ast,234,Modified fork of CPython's ast module that parses `# type:` comments,C,53,1,1747,2016-02-16 22:40:09+00:00,2023-07-03 22:56:14+00:00,True
+the-knights-who-say-ni,86,CLA enforcement bot for Python organization projects,Python,33,0,243,2016-03-28 16:39:27+00:00,2022-07-07 21:00:51+00:00,True
+devinabox,19,Documentation and tools to help host a sprint on Python core development,Python,8,6,54,2016-05-08 20:03:52+00:00,2016-05-09 19:23:54+00:00,False
+pythontestdotnet,15,source of pythontest.net (resources used for Python test suite),HTML,11,0,6586,2016-06-02 21:42:55+00:00,2026-09-16 15:41:17+00:00,False
+pythonineducation.org,33,The pythonineducation.org website,HTML,27,9,10534,2016-06-15 18:10:10+00:00,2022-04-09 16:53:15+00:00,False
+tlsproxy,10,,Python,8,0,2,2016-06-18 16:26:09+00:00,2016-06-18 16:27:14+00:00,False
+devguide,2114,The Python developer's guide,Python,1095,123,3338,2016-07-22 17:48:56+00:00,2026-11-22 09:25:00+00:00,False
+overload-sig,6,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",,3,3,1,2016-08-17 14:22:49+00:00,2023-12-02 16:53:56+00:00,True
+pyperformance,1044,Python Performance Benchmark Suite,Python,213,78,9975,2016-08-17 23:43:22+00:00,2026-11-22 10:56:07+00:00,False
+release-tools,66,Scripts for making (C)Python releases,Python,49,23,1449,2016-09-05 18:25:11+00:00,2026-11-14 09:31:58+00:00,False
+core-workflow,103,Issue tracker for CPython's workflow,Python,58,9,334,2016-12-10 00:36:07+00:00,2025-10-01 09:32:20+00:00,False
+buildmaster-config,61,Configuration for buildbot.python.org,Python,64,13,1063,2017-01-31 03:29:06+00:00,2026-11-20 19:14:47+00:00,False
+cpython,78456,The Python programming language,Python,36564,9384,917765,2017-02-10 19:23:51+00:00,2026-11-22 11:44:26+00:00,False
+docker-bpo,15,Docker image for bugs.python.org,Python,15,2,29,2017-02-26 20:47:20+00:00,2022-01-27 09:32:25+00:00,False
+bedevere,142,A bot to help identify missing information for CPython pull requests,Python,68,15,555,2017-04-07 18:15:00+00:00,2026-11-10 20:10:49+00:00,False
+cpython-source-deps,31,Source for packages that the cpython build process depends on,,49,0,198674,2017-05-22 17:20:29+00:00,2026-11-11 16:27:25+00:00,False
+cpython-bin-deps,31,Binaries that the cpython build process depends on,,37,0,1423467,2017-05-22 17:22:58+00:00,2026-09-29 15:37:46+00:00,False
+python-docs-fr,355,Mirroir de https://git.afpy.org/AFPy/python-docs-fr,Python,260,2,65303,2017-05-22 20:40:58+00:00,2026-10-30 14:34:22+00:00,False
+python-docs-theme,90,Sphinx theme for Python documentation,CSS,83,15,395,2017-06-04 21:14:32+00:00,2026-11-04 21:24:25+00:00,False
+python-docs-hu,13,Hungarian Translation of the Python Documentation,,8,0,53138,2017-06-11 13:32:05+00:00,2026-11-21 21:08:28+00:00,False
+python-docs-ja,75,Japanese Translation of the Python Documentation,Python,39,0,222218,2017-06-11 13:33:21+00:00,2026-11-21 23:48:17+00:00,False
+python-docs-bn-in,7,Bengali Translation of the Python Documentation,Makefile,3,5,3844,2017-06-11 13:34:47+00:00,2025-05-25 06:27:56+00:00,False
+python-docs-pt-br,166,Brazilian Portuguese translation of the Python Documentation,Python,44,18,253130,2017-06-22 21:33:42+00:00,2026-11-21 23:24:06+00:00,False
+psf-infra-meta,12,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :),,7,44,2,2017-06-23 02:32:37+00:00,2022-04-08 09:26:49+00:00,False
+consul-operator,19,A kubernetes operator for consul,Go,5,2,22,2017-08-05 21:57:14+00:00,2017-08-10 04:11:18+00:00,True
+redistributor-guide,9,Guidance & recommendations for anyone publishing their own binary builds of CPython,,3,1,5,2017-08-15 10:53:53+00:00,2017-08-15 10:53:54+00:00,True
+psf-community-resources,14,Short guides to PSF-related resources,,5,7,9,2017-08-17 16:27:10+00:00,2017-08-20 03:14:13+00:00,False
+miss-islington,117,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests,Python,46,4,482,2017-09-05 17:06:04+00:00,2026-11-11 16:52:50+00:00,False
+bpo-builder,8,bugs.python.org builder image & other deployment artifacts,Python,4,5,35,2017-12-15 08:00:38+00:00,2018-05-18 23:29:39+00:00,True
+python-docs-ko,78,Korean translation of the Python documentation,,57,377,33967,2018-01-12 13:07:00+00:00,2026-11-22 11:21:05+00:00,False
+python-dev-survey,12,Place for gathering feedback from the public on the Python Developers Survey,,2,12,3,2018-03-28 16:12:03+00:00,2018-03-28 16:47:38+00:00,False
+bugs.python.org,13,Meta-issue tracker for bugs.python.org,,6,4,2,2018-06-15 13:23:47+00:00,2018-06-26 13:16:57+00:00,False
+python-docs-zh-tw,287,Traditional Chinese (zh-tw) translation of the Python Documentation,Python,231,50,1643094,2018-06-24 06:19:52+00:00,2026-11-20 00:18:02+00:00,False
+blurb_it,35,`blurb add` over the internet,Python,24,8,1017,2018-09-12 00:53:09+00:00,2026-11-01 04:16:44+00:00,False
+python-docs-zh-cn,472,Simplified Chinese translation of the Python documentation,,107,8,352454,2018-10-22 13:03:51+00:00,2026-11-21 21:21:53+00:00,False
+mypy_extensions,157,Extensions for mypy,Python,42,8,55,2019-01-14 23:37:26+00:00,2026-11-03 16:11:37+00:00,False
+steering-council,183,Communications from the Steering Council,Makefile,36,11,219,2019-02-12 19:18:46+00:00,2026-11-05 21:46:39+00:00,False
+codespeed,41,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,Python,23,13,3307,2019-02-22 10:53:30+00:00,2026-11-22 08:55:16+00:00,False
+python-docs-it,16,Italian translation of the Python documentation.,,13,5,6938,2019-04-21 15:55:34+00:00,2024-06-18 22:26:00+00:00,False
+python-docs-es,372,Spanish translation of the Python documentation.,Python,417,443,47262,2019-05-06 15:33:13+00:00,2026-10-25 21:10:57+00:00,False
+cherry-picker,66,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.,Python,53,16,371,2019-05-30 20:49:46+00:00,2026-11-13 12:14:45+00:00,False
+.github,15,Organization-wide GitHub settings,,35,3,10,2019-05-31 01:27:21+00:00,2026-07-09 18:58:46+00:00,False
+python-docs-id,82,Terjemahan Bahasa Indonesia untuk Dokumentasi Python,Python,28,5,33670,2019-10-10 00:18:41+00:00,2026-11-22 00:21:34+00:00,False
+python-docs-pl,60,Polskie tłumaczenie dokumentacji Pythona,Python,17,6,126607,2019-12-10 23:37:12+00:00,2026-11-22 13:17:56+00:00,False
+exceptiongroups,23,An early draft of a PEP around Exception Groups in Python,,3,2,69,2019-12-16 19:41:57+00:00,2021-02-19 10:02:17+00:00,True
+hugs.python.org,11,,,3,1,7,2020-02-02 19:09:38+00:00,2021-05-12 21:47:46+00:00,False
+tzdata,125,Python package wrapping the IANA time zone database,Python,27,7,710,2020-02-21 14:32:53+00:00,2026-11-01 05:53:14+00:00,False
+pythoncapi-compat,112,  The pythoncapi-compat project can be used to write a C extension supporting a wide range of Python versions with a single code base.,C++,43,0,616,2020-06-04 17:09:06+00:00,2026-11-15 11:36:35+00:00,False
+core-sprint,18,Repo for Virtual Core Dev Sprint 2020,Python,16,2,511,2020-08-07 20:19:04+00:00,2020-10-23 13:20:02+00:00,True
+importlib_resources,75,Backport of the importlib.resources module,Python,54,12,1142,2020-10-21 21:02:58+00:00,2026-10-29 14:39:25+00:00,False
+importlib_metadata,143,Library to access metadata for Python packages,Python,106,16,1802,2020-10-22 20:13:11+00:00,2026-11-09 19:04:36+00:00,False
+pootle-python-org-backup,6,,Python,5,0,20549,2020-11-01 21:41:47+00:00,2025-06-23 14:27:31+00:00,True
+language-summit,9,Resources for the annual Python Language Summit,,2,0,3,2021-01-14 17:01:30+00:00,2021-01-14 19:23:57+00:00,False
+docs-community,56,Community management for documentation contributors and the Docs Workgroup,Makefile,29,21,2784,2021-04-16 18:19:40+00:00,2026-10-09 20:31:03+00:00,False
+discord-bot,25,Discord Bot for Core Devs Discord server,Python,10,4,11,2021-07-24 05:21:05+00:00,2023-07-08 13:10:22+00:00,False
+python-docs-tr,128,Turkish Translation of the Python Documentation,Python,49,34,10507,2021-12-18 13:34:26+00:00,2026-11-15 00:33:36+00:00,False
+typing_extensions,596,Backported and experimental type hints for Python,Python,155,19,2502,2022-05-19 13:12:25+00:00,2026-11-17 10:40:52+00:00,False
+python-docs-uk,33,Ukrainian translation of the Python Documentation,Makefile,15,12,2068,2022-06-16 22:26:58+00:00,2025-05-01 20:59:48+00:00,False
+bench_runner,10,Code for running pyperformance benchmarks on Github Action runners,Python,12,18,3577,2023-06-21 19:07:30+00:00,2026-11-17 22:13:23+00:00,False
+typing-council,57,Decisions by the Python Typing Council,,3,5,16,2023-11-28 00:34:08+00:00,2026-08-06 12:28:02+00:00,False
+python-docs-ru,21,Russian Translation of the Python Docs,,6,1,43135,2023-12-25 11:39:35+00:00,2026-11-22 00:10:25+00:00,False
+editorial-board,14,Communications of the Python Documentation Editorial Board,HTML,3,8,229,2024-01-08 23:57:46+00:00,2026-11-19 01:04:08+00:00,False
+python-docs-el,30,Greek Translation of the Python Documentation,Python,25,856,12569,2024-03-14 12:05:47+00:00,2026-07-24 15:36:09+00:00,False
+blurb,23,Command-line tool to manage CPython Misc/NEWS.d entries,Python,16,4,312,2024-03-20 15:41:45+00:00,2026-11-01 21:35:20+00:00,False
+webhook-mailer,4,GitHub Webhooks -> Email,Python,4,0,43,2024-06-25 15:03:10+00:00,2024-06-26 16:30:52+00:00,False
+psrt-ghsa-bot,7,Bot which adds the PSRT GitHub team and CVE IDs to GitHub Security Advisories,Python,4,10,247,2024-06-27 20:31:00+00:00,2026-11-16 21:10:58+00:00,False
+cpython-devcontainers,16,Repository for devcontainers of CPython,Dockerfile,28,2,129,2024-09-23 17:42:22+00:00,2026-11-02 22:59:02+00:00,False
+python-docs-fa,107,Farsi (Persian) translation of the official Python documentation,Python,19,33,57660,2025-02-10 00:01:14+00:00,2026-11-22 05:24:07+00:00,False
+python-docs-ro,3,O traducere în românește a documentației Python.,PowerShell,4,0,5143,2025-03-04 12:45:13+00:00,2025-11-16 08:00:26+00:00,False
+pymanager,376,The Python Install Manager (for Windows),Python,84,25,978,2025-04-28 16:59:04+00:00,2026-11-19 10:29:46+00:00,False
+memory.python.org,19,A memory benchmarking and analysis tool for CPython development,Python,9,9,2705,2025-06-21 21:12:24+00:00,2026-07-08 14:59:02+00:00,False
+python-docs-sv,2,Sweedish Translation of the Python Documentation,,1,0,32104,2025-08-13 18:16:02+00:00,2026-09-06 00:07:41+00:00,False
+prebuilt-cpython,33,Repository for discussing/planning prebuilt binaries of CPython,Python,11,3,114,2025-10-13 18:18:24+00:00,2026-11-17 22:29:56+00:00,False
+library-fuzzers,7,"Fuzzer definitions, seed corpora and dictionaries to fuzz-test the stdlib",Python,11,18,29695,2025-11-17 10:16:26+00:00,2026-10-22 16:50:08+00:00,False
+python-insider-blog,32,,Astro,14,12,11667,2026-02-13 05:49:21+00:00,2026-11-16 18:19:30+00:00,False
+python-docs-pa,6,Punjabi (India) translation of the Python Documentation.,,4,11,22605,2026-06-11 09:35:22+00:00,2026-11-22 00:18:37+00:00,False
+python-docs-de,1,German translation of the Python Documentation,Python,2,0,41903,2026-09-08 17:28:15+00:00,2026-11-16 21:15:50+00:00,False
+turtle-translations,2,Translations of the docstrings of Python's 'turtle' module.,Python,2,2,219,2026-09-12 15:57:14+00:00,2026-10-01 14:15:24+00:00,False
+packaging-council,6,Public Records from the Python Packaging Council,,4,6,23,2026-09-18 19:40:04+00:00,2026-11-06 15:30:47+00:00,False
