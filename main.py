@@ -31,7 +31,7 @@ else:
             ok, message = login_user(conn, username, password)
             if ok:
                 user = get_user(conn, username.strip())
-                log_in(user[1], user[3])          # the username and role stored in the database
+                log_in(user[1], user[3])
                 st.rerun()
             else:
                 st.error(message)
