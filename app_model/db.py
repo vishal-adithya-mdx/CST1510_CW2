@@ -1,7 +1,7 @@
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path(__file__).parent.parent / "DATA" / "app.db"
+DB_PATH = Path(__file__).parent.parent / "DATA" / "penguins.db"
 
 
 def connect_database(path=DB_PATH):

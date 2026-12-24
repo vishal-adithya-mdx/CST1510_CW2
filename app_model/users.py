@@ -88,19 +88,35 @@ def digit_exists(password):
     else:
         return False
 
-    
-def register_user(conn,username, password):
-    """Add a new user. Returns (True or False, a message)."""
 
-    hashed = bcrypt.hashpw(password.encode("utf-8"), 
-                           bcrypt.gensalt())
-    if len(password) < 8:
-        return (False,"Password must be at least 8 characters")
-    if special_char_exists(password) != True:
-        return (False, "Pasword must have atleast one special character.")
-    if digit_exists(password) != True:
-        return (False, "Password must have atleast one numeric character.")
-    
+class PasswordPolicy:
+    """Store and apply the password rules for registration."""
+
+    def __init__(self, min_length=8, *, require_digit=True, require_special_character=True):
+        self.min_length = min_length
+        self.require_digit = require_digit
+        self.require_special_character = require_special_character
+
+    def validate(self, password):
+        """Return whether the password passes and a message for any failed rule."""
+        if len(password) < self.min_length:
+            return False, f"Password must be at least {self.min_length} characters."
+        if self.require_special_character and not special_char_exists(password):
+            return False, "Password must have at least one special character."
+        if self.require_digit and not digit_exists(password):
+            return False, "Password must have at least one numeric character."
+        return True, ""
+
+
+registration_policy = PasswordPolicy()
+
+
+def register_user(conn, username, password):
+    """Add a new user. Returns (True or False, a message)."""
+    valid, message = registration_policy.validate(password)
+    if not valid:
+        return False, message
+
     try:
         add_user(conn, username, generate_hash(password))
     except sqlite3.IntegrityError:

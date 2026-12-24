@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palmer Penguins · Video Teleprompter</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      background: #10171b;
+      color: #eff6f3;
+      --muted: #aebfb9;
+      --accent: #88e1ca;
+      --border: #34454a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      width: min(100% - 2rem, 60rem);
+      margin: 0 auto;
+      padding: clamp(1rem, 4vh, 3rem) 0 2rem;
+    }
+    header, nav { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+    [hidden] { display: none; }
+    header { justify-content: space-between; }
+    header p { margin: 0; font-weight: 600; }
+    #clock { color: var(--accent); font-variant-numeric: tabular-nums; }
+    progress { width: 100%; height: .5rem; accent-color: var(--accent); }
+    nav { padding: 1rem 0; }
+    button, select {
+      font: inherit;
+      color: inherit;
+      background: #1e2b30;
+      border: 1px solid var(--border);
+      border-radius: .45rem;
+      padding: .55rem .85rem;
+    }
+    button { cursor: pointer; }
+    button:disabled { cursor: default; opacity: .45; }
+    #play { background: var(--accent); color: #10251f; font-weight: 700; }
+    select { max-width: 100%; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .shortcut, .time { color: var(--muted); }
+    article { padding: clamp(1rem, 3vw, 2.25rem) 0; border-top: 1px solid var(--border); }
+    .time { margin: 0 0 .3rem; font-variant-numeric: tabular-nums; }
+    h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 5vw, 3.15rem); line-height: 1.1; }
+    .screen { margin: 0 0 1.3rem; color: var(--accent); font-size: clamp(1rem, 2.6vw, 1.25rem); }
+    article ul { margin: 0; padding-left: 1.4em; font-size: clamp(1.15rem, 3.2vw, 1.8rem); line-height: 1.4; }
+    article li + li { margin-top: .5em; }
+    article code { font-size: .87em; overflow-wrap: anywhere; }
+    aside { color: var(--muted); border-top: 1px solid var(--border); padding-top: .85rem; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <header>
+    <p>Palmer Penguins · CST1510 recording</p>
+    <p id="clock" aria-label="Elapsed time">0:00 / 10:00</p>
+    <progress id="progress" max="600" value="0" aria-label="Rehearsal progress"></progress>
+  </header>
+
+  <nav aria-label="Teleprompter controls" hidden>
+    <button id="previous" type="button">Previous</button>
+    <button id="play" type="button">Start timed rehearsal</button>
+    <button id="next" type="button">Next</button>
+    <select id="jump" aria-label="Jump to a cue"></select>
+    <span class="shortcut">← / → change cue · Space starts or pauses</span>
+  </nav>
+
+  <main>
+    <article data-start="0">
+      <p class="time">0:00–0:45</p>
+      <h1>Introduce the project</h1>
+      <p class="screen">Camera and Streamlit Home</p>
+      <ul>
+        <li><strong>Name and project</strong> · Palmer Penguins Data App for CST1510.</li>
+        <li><strong>One row, one penguin</strong> · 344 observations across three species and three islands.</li>
+        <li><strong>Pick a question</strong> · Which species has the highest average body mass? Find out on Dashboard.</li>
+        <li><strong>What users can do</strong> · Sign in, find a record, compare species and save an edit.</li>
+      </ul>
+    </article>
+
+    <article data-start="45">
+      <p class="time">0:45–2:15</p>
+      <h1>Live demo</h1>
+      <p class="screen">Dashboard → Home → Data → Manage → Data</p>
+      <ul>
+        <li><strong>Try Dashboard signed out</strong> · The page asks you to log in.</li>
+        <li><strong>Register → log in</strong> · Use a fresh demo account. Keep the password fields masked.</li>
+        <li><strong>Find one penguin</strong> · Note its <code>row_id</code> and body mass on Data.</li>
+        <li><strong>Save → verify</strong> · Edit that body mass in Manage, then show the new value on Data.</li>
+      </ul>
+    </article>
+
+    <article data-start="135">
+      <p class="time">2:15–3:15</p>
+      <h1>Follow the data</h1>
+      <p class="screen">DATA/penguins.csv → load_data.py → app_model/records.py → Dashboard</p>
+      <ul>
+        <li><strong>CSV is the starting data</strong> · Five columns, 344 rows. Point to species and body mass.</li>
+        <li><strong>Import once</strong> · <code>load_data.py</code> calls <code>load_csv()</code>. Pandas reads the CSV and writes the SQLite <code>records</code> table.</li>
+        <li><strong>SQLite keeps edits</strong> · Data, Manage and Dashboard all use the shared table. The demo edit is visible when Data reads it again.</li>
+        <li><strong>Two missing measurements</strong> · Select body mass and explain why its dashboard count is 342. A missing CSV gets a message from the loader.</li>
+      </ul>
+    </article>
+
+    <article data-start="195">
+      <p class="time">3:15–4:15</p>
+      <h1>Classes and objects</h1>
+      <p class="screen">app_model/users.py → PasswordPolicy → register_user()</p>
+      <ul>
+        <li><strong>Class and object</strong> · <code>PasswordPolicy</code> defines the checks. <code>registration_policy = PasswordPolicy()</code> creates the object registration uses.</li>
+        <li><strong>Settings the object holds</strong> · Point to <code>__init__()</code> and the defaults of eight characters, one digit and one special character.</li>
+        <li><strong>Follow one failed rule</strong> · A long enough password with no digit gets the numeric-character message from <code>validate()</code>. Registration shows that message and stops.</li>
+        <li><strong>Why a class?</strong> The settings and checks live together. A policy instance could require 12 characters and use the same <code>validate()</code> method. These are your existing checks organised into a class with Codex assistance.</li>
+      </ul>
+    </article>
+
+    <article data-start="255">
+      <p class="time">4:15–5:20</p>
+      <h1>Register and log in</h1>
+      <p class="screen">main.py → app_model/users.py</p>
+      <ul>
+        <li><strong>Validation → hashing → SQLite</strong> · The form confirms the password. <code>register_user()</code> calls the policy, hashes a passing password and saves the account.</li>
+        <li><strong>Hash to protect the password</strong> · SQLite stores a one-way bcrypt hash. If someone gets a copy of the database, they still have to guess the password. Bcrypt makes each guess costly.</li>
+        <li><strong>Fresh salt per password</strong> · <code>gensalt()</code> adds randomness, so two accounts using the same password get different hashes. The salt is stored in the hash.</li>
+        <li><strong>Check on login</strong> · <code>checkpw()</code> checks the typed password against the stored hash using its salt. A match allows the app to mark the session as signed in.</li>
+      </ul>
+    </article>
+
+    <article data-start="320">
+      <p class="time">5:20–6:20</p>
+      <h1>Follow a SQLite record</h1>
+      <p class="screen">pages/3_Manage.py → app_model/records.py</p>
+      <ul>
+        <li><strong>Same penguin from the demo</strong> · Trace Save change → <code>update_record()</code> → SQLite → Data.</li>
+        <li><strong>One row</strong> · <code>WHERE rowid = ?</code> targets the chosen penguin. An update or delete with the filter removed would affect every row.</li>
+        <li><strong>Placeholders keep input as data</strong> · SQL injection happens when input is interpreted as SQL. Bind values with <code>?</code> and check column names against the table.</li>
+        <li><strong>Four operations</strong> · Add with <code>INSERT</code>, view with <code>SELECT</code>, edit with <code>UPDATE</code>, remove with <code>DELETE</code>. <code>commit()</code> saves the write.</li>
+      </ul>
+    </article>
+
+    <article data-start="380">
+      <p class="time">6:20–7:25</p>
+      <h1>Trace a Streamlit click</h1>
+      <p class="screen">main.py → app_model/session.py → pages/2_Dashboard.py</p>
+      <ul>
+        <li><strong>Form submit</strong> · Streamlit reruns the script. On a successful login, <code>log_in()</code> sets the session flag and the app calls <code>st.rerun()</code>.</li>
+        <li><strong>Remember the login</strong> · <code>st.session_state</code> carries the login flag across reruns and page changes in this browser session.</li>
+        <li><strong>Check before reading data</strong> · Signed out? <code>require_login()</code> reaches <code>st.stop()</code> before Dashboard reads SQLite.</li>
+        <li><strong>Change one filter</strong> · Pick species and body mass. Show how filtering the rows changes what goes into the average chart.</li>
+      </ul>
+    </article>
+
+    <article data-start="445">
+      <p class="time">7:25–8:30</p>
+      <h1>Test and run</h1>
+      <p class="screen">tests/test_project.py → terminal → README.md</p>
+      <ul>
+        <li><strong>Temporary database</strong> · <code>test_add_update_delete()</code> can change records safely in its own SQLite file.</li>
+        <li><strong>What would fail?</strong> Editing the wrong row leaves row 1 with the old score. Point to the assertion expecting 9.0.</li>
+        <li><strong>Run it</strong> · <code>requirements.txt</code> lists dependencies. Import with <code>python load_data.py</code> on a fresh setup, then launch with <code>streamlit run main.py</code>. There were 11 passing tests.</li>
+        <li><strong>Keep the key private</strong> · <code>.gitignore</code> excludes secrets. <code>find_api_key()</code> checks the environment, then Streamlit secrets. Show only the example file.</li>
+      </ul>
+    </article>
+
+    <article data-start="510">
+      <p class="time">8:30–10:00</p>
+      <h1>Bug, improvement and close</h1>
+      <p class="screen">app_model/db.py → load_data.py → Data → camera</p>
+      <ul>
+        <li><strong>Bug you investigated</strong> · If this matches your experience, explain how the old <code>app.db</code> still held the previous dataset when you switched to penguins.</li>
+        <li><strong>Fix and check</strong> · Load <code>penguins.csv</code>, connect to <code>penguins.db</code>, verify the penguin columns and 344 rows.</li>
+        <li><strong>One improvement</strong> · Put the measurement count beside each average so users can see how many observations it represents.</li>
+        <li><strong>Wrap up</strong> · One SQLite table powers viewing, editing and charts. Say where you used Codex and what you can explain yourself.</li>
+      </ul>
+    </article>
+  </main>
+
+  <aside>Record in one take with camera and microphone on. Aim for 10 minutes, within the 9–11 minute window. Speak from the cues in your own words and keep passwords, API keys and <code>.env</code> off screen.</aside>
+
+  <script>
+    const duration = 600;
+    const cards = [...document.querySelectorAll('main article')];
+    const starts = cards.map(card => Number(card.dataset.start));
+    const previous = document.querySelector('#previous');
+    const next = document.querySelector('#next');
+    const play = document.querySelector('#play');
+    const jump = document.querySelector('#jump');
+    const progress = document.querySelector('#progress');
+    const clock = document.querySelector('#clock');
+    let index = 0;
+    let elapsed = 0;
+    let anchor = 0;
+    let timer = null;
+
+    function formatTime(seconds) {
+      return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
+    }
+
+    function render() {
+      const current = starts.findLastIndex(start => start <= elapsed);
+      if (current !== index) window.scrollTo(0, 0);
+      index = current;
+      cards.forEach((card, position) => { card.hidden = position !== index; });
+      previous.disabled = index === 0;
+      next.disabled = index === cards.length - 1;
+      jump.selectedIndex = index;
+      progress.value = elapsed;
+      clock.textContent = `${formatTime(elapsed)} / ${formatTime(duration)}`;
+      play.textContent = timer !== null ? 'Pause' : elapsed === duration ? 'Restart' : 'Start timed rehearsal';
+    }
+
+    function tick() {
+      elapsed = Math.min(duration, (performance.now() - anchor) / 1000);
+      if (elapsed === duration) {
+        clearInterval(timer);
+        timer = null;
+      }
+      render();
+    }
+
+    function seek(position) {
+      elapsed = starts[Math.min(cards.length - 1, Math.max(0, position))];
+      anchor = performance.now() - elapsed * 1000;
+      render();
+    }
+
+    function togglePlayback() {
+      if (timer === null) {
+        if (elapsed === duration) seek(0);
+        anchor = performance.now() - elapsed * 1000;
+        timer = setInterval(tick, 200);
+      } else {
+        tick();
+        clearInterval(timer);
+        timer = null;
+      }
+      render();
+    }
+
+    cards.forEach((card, position) => {
+      const option = document.createElement('option');
+      option.textContent = `${formatTime(starts[position])} · ${card.querySelector('h1').textContent}`;
+      jump.append(option);
+    });
+    previous.addEventListener('click', () => seek(index - 1));
+    next.addEventListener('click', () => seek(index + 1));
+    play.addEventListener('click', togglePlayback);
+    jump.addEventListener('change', () => seek(jump.selectedIndex));
+    document.addEventListener('keydown', event => {
+      if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest('select')) return;
+      if (event.key === 'ArrowLeft') seek(index - 1);
+      else if (event.key === 'ArrowRight') seek(index + 1);
+      else if (event.code === 'Space') {
+        if (!event.repeat) togglePlayback();
+      }
+      else return;
+      event.preventDefault();
+    });
+    render();
+    document.querySelector('nav').hidden = false;
+  </script>
+</body>
+</html>

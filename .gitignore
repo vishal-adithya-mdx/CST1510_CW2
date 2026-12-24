@@ -4,7 +4,9 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 .env
-DATA/app.db
-DATA/users.txt
+DATA/*.db
+DATA/*.db-*
+users.txt
 .streamlit/secrets.toml
+PRIVATE_README.md
 practice/
